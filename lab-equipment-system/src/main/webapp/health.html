@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Health Check</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <style>body{font-family:Segoe UI,Arial,sans-serif;padding:40px;color:#333}</style>
+  </head>
+  <body>
+    <h1>Health Check</h1>
+    <p>应用包已部署（静态健康页）。如果你能看到此页面，说明静态资源被正确提供。</p>
+    <p>时间: <span id="t"></span></p>
+    <script>document.getElementById('t').textContent=new Date().toLocaleString();</script>
+  </body>
+</html>

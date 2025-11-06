@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>申请借用</title>
+</head>
+<body>
+<h2>申请借用</h2>
+<form method="post" action="/lab-equipment-system/borrow/add">
+    设备: 
+    <select name="equipmentId">
+        
+            <option value="1">戴尔台式机 (实验室A101)</option>
+        
+            <option value="2">惠普笔记本 (实验室A102)</option>
+        
+            <option value="3">数字示波器 (实验室B201)</option>
+        
+            <option value="4">函数信号发生器 (实验室B202)</option>
+        
+            <option value="5">数字万用表 (实验室B203)</option>
+        
+            <option value="6">路由器 (网络中心)</option>
+        
+            <option value="7">交换机 (网络中心)</option>
+        
+            <option value="8">激光打印机 (办公室)</option>
+        
+            <option value="9">投影仪 (会议室)</option>
+        
+            <option value="10">扫描仪 (办公室)</option>
+        
+    </select><br/>
+    借用目的: <input type="text" name="purpose"/><br/>
+    开始时间: <input type="datetime-local" name="borrowDate"/><br/>
+    预计归还: <input type="datetime-local" name="expectedReturnDate"/><br/>
+    <button type="submit">提交申请</button>
+</form>
+
+<p><a href="/lab-equipment-system/equipment/list">返回设备列表</a></p>
+</body>
+</html>
